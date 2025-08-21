@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSell - Buy & Sell Used Books Online </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"> 
+                <i class="fas fa-book-open me-2"></i>BookSell
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="books.html">Browse Books</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sell.html">Sell Books</a></li>
+                    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-white mb-4">Buy & Sell Used Books Online - Rajan Parmar </h1>
+                    <p class="lead text-white mb-4">Connect with students across India to buy textbooks at 70% off or sell your old books for cash!</p>
+                    <div class="d-flex gap-3">
+                        <a href="books.html" class="btn btn-light btn-lg px-4">Browse Books</a>
+                        <a href="sell.html" class="btn btn-outline-light btn-lg px-4">Sell Now</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <h3 class="stat-number" data-count="25000">0</h3>
+                        <p class="stat-label">Books Available</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <h3 class="stat-number" data-count="150000">0</h3>
+                        <p class="stat-label">Students Served</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <h3 class="stat-number" data-count="500000">0</h3>
+                        <p class="stat-label">₹ Saved</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">How BookSwap Works</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 how-it-works-card">
+                        <div class="card-body text-center">
+                            <div class="step-number">1</div>
+                            <h4 class="my-3">List Your Book</h4>
+                            <p>Create an account and post your book details with photos in minutes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 how-it-works-card">
+                        <div class="card-body text-center">
+                            <div class="step-number">2</div>
+                            <h4 class="my-3">Set Your Price</h4>
+                            <p>Choose your selling price and payment method (UPI/Bank Transfer)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 how-it-works-card">
+                        <div class="card-body text-center">
+                            <div class="step-number">3</div>
+                            <h4 class="my-3">Get Paid</h4>
+                            <p>Receive payment directly to your account when your book sells</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="how-it-works.html" class="btn btn-outline-primary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2>Newly Added Books</h2>
+                <a href="books.html" class="btn btn-outline-primary">View All</a>
+            </div>
+            <div class="row" id="featuredBooks">
+                <!-- Books will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">What Our Community Says</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="mb-4">"I sold all my engineering textbooks after graduation and made ₹8000! BookSwap made the process so easy."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="uchiha.jpg" class="rounded-circle me-3" width="50" alt="User">
+                                <div>
+                                    <h6 class="mb-0">Rahul Sharma</h6>
+                                    <small class="text-muted">Computer Science Student</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="mb-4">"Saved over ₹5000 this semester by buying used books. The quality was better than I expected!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle me-3" width="50" alt="User">
+                                <div>
+                                    <h6 class="mb-0">Priya Patel</h6>
+                                    <small class="text-muted">Medical Student</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card testimonial-card h-100">
+                        <div class="card-body">
+                            <div class="rating mb-3">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="mb-4">"As a book lover, I love finding rare editions at affordable prices. BookSwap is my go-to platform now."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle me-3" width="50" alt="User">
+                                <div>
+                                    <h6 class="mb-0">Ananya Gupta</h6>
+                                    <small class="text-muted">Literature Student</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Buy or Sell Books?</h2>
+            <p class="lead mb-4">Join thousands of students saving money and earning from their old books</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="register.html" class="btn btn-light btn-lg px-4">Get Started</a>
+                <a href="how-it-works.html" class="btn btn-outline-light btn-lg px-4">Learn How</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured On Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Featured On</h2>
+    
+    <div class="row justify-content-center align-items-center">
+      <!-- Logo 1 -->
+      <div class="col-6 col-md-3 mb-4 text-center">
+        <div class="featured-logo">
+          <img src="data:image/png;base64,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" alt="TechCrunch" class="img-fluid grayscale">
+          <div class="hover-text">TechCrunch</div>
+        </div>
+      </div>
+      
+      <!-- Logo 2 -->
+      <div class="col-6 col-md-3 mb-4 text-center">
+        <div class="featured-logo">
+          <img src="data:image/png;base64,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" alt="Forbes" class="img-fluid grayscale">
+          <div class="hover-text">Forbes</div>
+        </div>
+      </div>
+      
+      <!-- Logo 3 -->
+      <div class="col-6 col-md-3 mb-4 text-center">
+        <div class="featured-logo">
+          <img src="data:image/png;base64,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" alt="Inc Magazine" class="img-fluid grayscale">
+          <div class="hover-text">Inc Magazine</div>
+        </div>
+      </div>
+      
+      <!-- Logo 4 -->
+      <div class="col-6 col-md-3 mb-4 text-center">
+        <div class="featured-logo">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi3LzRyMBLEjSyu9mHxIviuPKe1_BzrQGd7Q&s" alt="Entrepreneur" class="img-fluid grayscale">
+          <div class="hover-text">Entrepreneur</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3"><i class="fas fa-book-open me-2"></i>BookSwap</h5>
+                    <p>India's leading student-to-student book exchange platform since 2025.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/rajan-parmar-23102006" class="text-white me-3"  target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/rajan_parmar_23?igsh=MTlmOWxsNXYxenloOQ==" class="text-white me-3" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/rajan-parmar-458978301/" class="text-white" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2"><a href="index.html" class="text-white-50">Home</a></li>
+                        <li class="mb-2"><a href="books.html" class="text-white-50">Browse Books</a></li>
+                        <li class="mb-2"><a href="sell.html" class="text-white-50">Sell Books</a></li>
+                        <li class="mb-2"><a href="how-it-works.html" class="text-white-50">How It Works</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-white-50">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Help & Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="faq.html" class="text-white-50">FAQs</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-white-50">Contact Us</a></li>
+                        <li class="mb-2"><a href="privacy.html" class="text-white-50">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="terms.html" class="text-white-50">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> GMIU BHAVNAGAR </li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +91 97730981981</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>rajan76858@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-secondary">
+            <div class="text-center">
+                <p class="mb-0">© 2025 BookSwap. All rights reserved. | Developed by <strong>Rajan parmar</strong> (Enrollment: <strong>240905040052</strong>)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

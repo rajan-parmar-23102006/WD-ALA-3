@@ -1,0 +1,158 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Browse Books | BookSwap</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fas fa-book-open me-2"></i>BookSwap
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="books.html">Browse Books</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sell.html">Sell Books</a></li>
+                        <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item ms-3"><a class="btn btn-outline-light" href="login.html"><i class="fas fa-user me-1"></i>Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="py-5 mt-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <h1>Browse Books</h1>
+                        <p class="text-muted">Find affordable used books from students across India</p>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" class="form-control" placeholder="Search by title, author, or ISBN...">
+                            <button class="btn btn-primary">Search</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-3 mb-4">
+                        <div class="card filter-card">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0">Filters</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <h6 class="mb-3">Categories</h6>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cat-textbooks" checked>
+                                        <label class="form-check-label" for="cat-textbooks">Textbooks</label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cat-fiction">
+                                        <label class="form-check-label" for="cat-fiction">Fiction</label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cat-nonfiction">
+                                        <label class="form-check-label" for="cat-nonfiction">Non-Fiction</label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cat-academic">
+                                        <label class="form-check-label" for="cat-academic">Academic</label>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6 class="mb-3">Price Range</h6>
+                                    <div class="range-slider">
+                                        <input type="range" class="form-range" min="0" max="5000" step="100" id="priceRange">
+                                        <div class="d-flex justify-content-between">
+                                            <span>₹0</span>
+                                            <span>₹5000</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <h6 class="mb-3">Condition</h6>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cond-new" checked>
+                                        <label class="form-check-label" for="cond-new">Like New</label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cond-good" checked>
+                                        <label class="form-check-label" for="cond-good">Good</label>
+                                    </div>
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="cond-fair" checked>
+                                        <label class="form-check-label" for="cond-fair">Fair</label>
+                                    </div>
+                                </div>
+
+                                <button class="btn btn-primary w-100">Apply Filters</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-9">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div>
+                                <span class="text-muted">Showing 1-12 of 256 results</span>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <span class="me-2 text-muted">Sort by:</span>
+                                <select class="form-select form-select-sm w-auto">
+                                    <option>Newest</option>
+                                    <option>Price: Low to High</option>
+                                    <option>Price: High to Low</option>
+                                    <option>Most Popular</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row" id="booksGrid">
+                            <!-- Books will be loaded via JavaScript -->
+                        </div>
+
+                        <nav class="mt-5">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled">
+                                    <a class="page-link" href="#" tabindex="-1">Previous</a>
+                                </li>
+                                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#">Next</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="py-5 bg-dark text-white">
+            <div class="container">
+                <!-- Same footer as index.html -->
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+    </html>

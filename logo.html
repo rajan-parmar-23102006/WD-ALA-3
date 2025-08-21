@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCHRIFT SPIEL Event Poster</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Roboto:wght@300;400&display=swap">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .poster-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+            position: relative;
+        }
+        
+        .poster {
+            background: linear-gradient(145deg, #121212, #0a0a0a);
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6),
+                        0 0 0 4px rgba(255, 255, 255, 0.05),
+                        0 0 40px rgba(0, 150, 255, 0.1);
+            padding: 5rem;
+            position: relative;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr auto;
+            min-height: 80vh;
+        }
+        
+        .glow-effect {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 150%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(0, 150, 255, 0.2) 0%, transparent 70%);
+            z-index: 0;
+            animation: glow-pulse 8s infinite alternate;
+        }
+        
+        @keyframes glow-pulse {
+            0% { opacity: 0.3; }
+            100% { opacity: 0.8; }
+        }
+        
+        .event-title {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .schrift {
+            font-size: 12vw;
+            font-weight: 900;
+            line-height: 0.85;
+            letter-spacing: -0.05em;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2),
+                         0 0 20px rgba(0, 150, 255, 0.3);
+            margin-bottom: 1rem;
+            animation: text-emerge 1.5s ease-out forwards;
+            opacity: 0;
+        }
+        
+        .spiel {
+            font-size: 12vw;
+            font-weight: 900;
+            line-height: 0.85;
+            letter-spacing: -0.05em;
+            text-transform: uppercase;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2),
+                         0 0 20px rgba(0, 150, 255, 0.3);
+            animation: text-emerge 1.5s ease-out 0.2s forwards;
+            opacity: 0;
+        }
+        
+        @keyframes text-emerge {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .event-details {
+            text-align: center;
+            padding: 2.5rem;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-top: 2rem;
+            position: relative;
+            z-index: 2;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .date, .location, .time {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 300;
+            font-size: 1.8rem;
+            letter-spacing: 0.1em;
+            margin: 0.8rem 0;
+            color: #e0e0e0;
+            text-transform: uppercase;
+        }
+        
+        .date {
+            color: #4fc3f7;
+            font-weight: 400;
+        }
+        
+        .divider {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #4fc3f7, #29b6f6, #4fc3f7, transparent);
+            margin: 1.5rem auto;
+            border-radius: 3px;
+        }
+        
+        .floating {
+            position: absolute;
+            opacity: 0.05;
+            font-size: 24rem;
+            font-weight: 900;
+            z-index: 1;
+            animation: float 25s infinite linear;
+        }
+        
+        .floating-1 {
+            top: 10%;
+            left: 5%;
+            animation-duration: 30s;
+        }
+        
+        .floating-2 {
+            bottom: 15%;
+            right: 8%;
+            animation-duration: 35s;
+            animation-direction: reverse;
+        }
+        
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(20px, 20px) rotate(5deg); }
+            50% { transform: translate(0, 40px) rotate(0deg); }
+            75% { transform: translate(-20px, 20px) rotate(-5deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+        
+        .watermark {
+            position: absolute;
+            bottom: 2rem;
+            right: 2rem;
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.2);
+            letter-spacing: 0.1em;
+        }
+        
+        @media (max-width: 768px) {
+            .poster {
+                padding: 3rem 1.5rem;
+            }
+            
+            .schrift, .spiel {
+                font-size: 15vw;
+            }
+            
+            .event-details {
+                padding: 1.5rem;
+            }
+            
+            .date, .location, .time {
+                font-size: 1.3rem;
+            }
+            
+            .floating {
+                font-size: 15rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="poster-container">
+        <div class="poster">
+            <div class="glow-effect"></div>
+            
+            <div class="floating floating-1">S</div>
+            <div class="floating floating-2">P</div>
+            
+            <div class="event-title">
+                <h1 class="schrift">કલાઑ ની </h1>
+                <h1 class="spiel">છાયા </h1>
+            </div>
+            
+            <div class="event-details">
+                <div class="date">20 SEPTEMBER 2025</div>
+                <div class="divider"></div>
+                <div class="location">EAT2DRIVE CAFE BHAVNAGAR </div>
+                <div class="time">7:00 PM - MIDNIGHT</div>
+            </div>
+            
+            <div class="watermark">કલાઑ ની છાયા</div>
+        </div>
+    </div>
+    
+    <script>
+        // Add subtle interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            const poster = document.querySelector('.poster');
+            const glow = document.querySelector('.glow-effect');
+            
+            poster.addEventListener('mousemove', (e) => {
+                const rect = poster.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                glow.style.background = `radial-gradient(circle at ${x}px ${y}px, rgba(0, 150, 255, 0.3) 0%, transparent 70%)`;
+            });
+            
+            poster.addEventListener('mouseleave', () => {
+                glow.style.background = 'radial-gradient(circle, rgba(0, 150, 255, 0.2) 0%, transparent 70%)';
+            });
+        });
+    </script>
+</body>
+</html>

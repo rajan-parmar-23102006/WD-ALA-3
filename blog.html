@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | BookSwap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-book-open me-2"></i>BookSwap
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="books.html">Browse Books</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sell.html">Sell Books</a></li>
+                    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-3"><a class="btn btn-outline-light" href="login.html"><i class="fas fa-user me-1"></i>Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="blog-hero py-5 text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-4">BookSwap Blog</h1>
+                    <p class="lead mb-4">Tips, guides, and stories about buying and selling used books</p>
+                    <div class="search-box mx-auto">
+                        <i class="fas fa-search"></i>
+                        <input type="text" class="form-control" placeholder="Search blog posts...">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8 mb-5 mb-lg-0">
+                    <!-- Featured Post -->
+                    <div class="card mb-5 featured-post">
+                        <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Featured Post">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-primary me-2">Featured</span>
+                                <small class="text-muted">June 15, 2023 • 5 min read</small>
+                            </div>
+                            <h2 class="card-title">Where and How to Sell Old Books Online for Cash</h2>
+                            <p class="card-text">A complete guide to turning your old books into money with minimal effort. Learn the best practices for listing, pricing, and shipping your books to maximize your earnings.</p>
+                            <a href="blog-post.html" class="btn btn-primary">Read More</a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Posts Grid -->
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 blog-post-card">
+                                <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Blog Post">
+                                <div class="card-body">
+                                    <small class="text-muted">May 28, 2023 • 4 min read</small>
+                                    <h3 class="card-title h5">Textbook Buying Guide: How to Save Money Each Semester</h3>
+                                    <p class="card-text">Discover strategies for finding affordable textbooks without compromising on quality or edition requirements.</p>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="blog-post.html" class="btn btn-sm btn-outline-primary">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 blog-post-card">
+                                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Blog Post">
+                                <div class="card-body">
+                                    <small class="text-muted">May 15, 2023 • 6 min read</small>
+                                    <h3 class="card-title h5">The Environmental Impact of Buying Used Books</h3>
+                                    <p class="card-text">How choosing secondhand books helps reduce paper waste and your carbon footprint as a student.</p>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="blog-post.html" class="btn btn-sm btn-outline-primary">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 blog-post-card">
+                                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Blog Post">
+                                <div class="card-body">
+                                    <small class="text-muted">April 30, 2023 • 3 min read</small>
+                                    <h3 class="card-title h5">5 Books Every Engineering Student Should Read</h3>
+                                    <p class="card-text">Beyond textbooks: Essential reads that will expand your technical knowledge and career prospects.</p>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="blog-post.html" class="btn btn-sm btn-outline-primary">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="card h-100 blog-post-card">
+                                <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Blog Post">
+                                <div class="card-body">
+                                    <small class="text-muted">April 18, 2023 • 7 min read</small>
+                                    <h3 class="card-title h5">How to Determine the Right Price for Your Used Books</h3>
+                                    <p class="card-text">Factors that affect resale value and how to price competitively to sell quickly while maximizing profit.</p>
+                                </div>
+                                <div class="card-footer bg-transparent">
+                                    <a href="blog-post.html" class="btn btn-sm btn-outline-primary">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">Previous</a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="card mb-4">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Categories</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="#" class="text-decoration-none">Buying Guides (12)</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none">Selling Tips (8)</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none">Student Life (5)</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none">Book Recommendations (15)</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none">Sustainability (3)</a></li>
+                                <li><a href="#" class="text-decoration-none">Success Stories (7)</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card mb-4">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Popular Tags</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="tags">
+                                <a href="#" class="tag">#textbooks</a>
+                                <a href="#" class="tag">#savemoney</a>
+                                <a href="#" class="tag">#bookcare</a>
+                                <a href="#" class="tag">#mustread</a>
+                                <a href="#" class="tag">#studentlife</a>
+                                <a href="#" class="tag">#sustainability</a>
+                                <a href="#" class="tag">#engineering</a>
+                                <a href="#" class="tag">#medschool</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card mb-4">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Subscribe</h5>
+                        </div>
+                        <div class="card-body">
+                            <p>Get the latest blog posts and book recommendations delivered to your inbox.</p>
+                            <form>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Your email address">
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Popular Posts</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="list-group list-group-flush">
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">Where to Sell Old Books Online</h6>
+                                        <small>3 days ago</small>
+                                    </div>
+                                    <small class="text-muted">1,245 views</small>
+                                </a>
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">Textbook Buying Guide</h6>
+                                        <small>1 week ago</small>
+                                    </div>
+                                    <small class="text-muted">982 views</small>
+                                </a>
+                                <a href="#" class="list-group-item list-group-item-action">
+                                    <div class="d-flex w-100 justify-content-between">
+                                        <h6 class="mb-1">5 Engineering Books You Need</h6>
+                                        <small>2 weeks ago</small>
+                                    </div>
+                                    <small class="text-muted">756 views</small>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Ready to Buy or Sell Books?</h2>
+            <p class="lead mb-4">Join thousands of students saving money and earning from their old books</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="register.html" class="btn btn-light btn-lg px-4">Get Started</a>
+                <a href="how-it-works.html" class="btn btn-outline-light btn-lg px-4">Learn How</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark text-white">
+        <div class="container">
+            <!-- Same footer as index.html -->
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
